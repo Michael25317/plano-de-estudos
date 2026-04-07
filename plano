@@ -1,0 +1,101 @@
+🧩 VISÃO DO DIA A DIA
+
+Como é o trabalho de um(a) Engenheiro de Software (Backend / Cloud):
+
+Desenvolver e manter APIs escaláveis e resilientes
+Projetar arquiteturas distribuídas (microservices, event-driven)
+Trabalhar com serviços cloud (deploy, monitoramento, custo)
+Otimizar performance e lidar com alta disponibilidade
+Colaborar com times de frontend, dados e DevOps
+🧠 MAPA DE SKILLS
+CORE SKILLS (essenciais):
+Arquitetura de sistemas distribuídos (microservices, mensageria, APIs REST/GraphQL)
+Cloud (AWS: EC2, Lambda, S3, RDS, DynamoDB, IAM)
+Design e otimização de banco de dados (SQL + NoSQL)
+NICE-TO-HAVE (complementares):
+Engenharia de dados (ETL, pipelines, streaming com Kafka)
+Inteligência Artificial aplicada (APIs, embeddings, integração com backend)
+FERRAMENTAS E TECNOLOGIAS:
+Java (Spring Boot), Python (FastAPI)
+AWS (Lambda, ECS, SQS, SNS, API Gateway)
+Docker, Kubernetes, Terraform
+📅 ROADMAP DE 90 DIAS
+
+ADAPTADO PARA: 6 horas/semana
+
+MÊS 1 - FUNDAMENTOS
+SEMANA 1-2:
+Revisar arquitetura backend moderna (REST, Clean Architecture, SOLID)
+Aprofundar Spring Boot (segurança, testes, performance)
+SEMANA 3-4:
+AWS na prática: Lambda + API Gateway + DynamoDB
+Introdução a Infra as Code com Terraform
+MÊS 2 - PRÁTICA
+SEMANA 5-6:
+Criar microserviço com Spring Boot + comunicação via SQS/SNS
+Implementar autenticação (JWT/OAuth2)
+SEMANA 7-8:
+Containerização com Docker + deploy em ECS ou Kubernetes
+Observabilidade: logs, métricas (CloudWatch, Prometheus)
+MÊS 3 - PORTFÓLIO E PREPARAÇÃO
+SEMANA 9-10:
+Desenvolver projeto completo (backend + cloud + dados)
+Aplicar boas práticas (testes, CI/CD, documentação)
+SEMANA 11-12:
+Refinar projeto (performance, escalabilidade, custo AWS)
+Treinar entrevistas técnicas e system design
+🚀 PROJETO DE PORTFÓLIO
+PROJETO: Plataforma de Processamento de Dados Inteligente
+O QUE FAZER:
+
+Construir uma API backend que recebe dados (ex: uploads ou eventos), processa via pipeline (fila + worker), armazena resultados e expõe insights — com integração opcional de IA.
+
+ENTREGÁVEIS:
+API REST em Spring Boot com endpoints documentados
+Pipeline assíncrono com SQS + worker (Java/Python)
+Deploy completo na AWS com Terraform
+CRITÉRIOS DE ACEITAÇÃO:
+Sistema suporta processamento assíncrono e escalável
+Código organizado com testes automatizados
+Deploy reproduzível e documentado
+DICA:
+
+Foque em qualidade e arquitetura, não só features. Um projeto bem estruturado vale mais que vários simples. 💡
+
+💬 ROTEIRO DE ENTREVISTAS
+PERGUNTA 1: Como você projeta uma API escalável?
+
+COMO RESPONDER:
+Explique uso de stateless services, load balancing, cache (Redis), e separação por microserviços. Cite experiências práticas.
+
+PERGUNTA 2: Como você usa AWS no seu dia a dia?
+
+COMO RESPONDER:
+Descreva serviços usados (Lambda, ECS, S3), decisões de arquitetura e como otimiza custo e performance.
+
+PERGUNTA 3: Como você garante qualidade no código?
+
+COMO RESPONDER:
+Fale sobre testes (unitários/integrados), code review, CI/CD e padrões como Clean Code.
+
+PERGUNTA 4: Explique um sistema que você construiu
+
+COMO RESPONDER:
+Use estrutura: problema → solução → arquitetura → desafios → resultados.
+
+PERGUNTA 5: Como você lidaria com alta carga?
+
+COMO RESPONDER:
+Fale sobre scaling horizontal, filas, caching, CDN e throttling.
+
+🎓 TRILHA DIO RECOMENDADA
+TRILHA: Bootcamp Java Cloud Developer (AWS)
+POR QUE ESSA TRILHA:
+
+Conecta diretamente com seu stack atual (Java + AWS) e fortalece sua evolução para backend/cloud avançado — alinhado ao seu objetivo de crescimento.
+
+PRÓXIMOS PASSOS:
+Acesse dio.me
+Busque por "Java Cloud Developer AWS"
+Inscreva-se gratuitamente
+Siga o cronograma junto com este roadmap
